@@ -1,0 +1,6 @@
+Evaluate degree:
+------------------------------
+Final Result
+Average accuracy: 0.747 ± 0.011
+Average AUC:      0.798 ± 0.008
+------------------------------

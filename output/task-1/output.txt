@@ -1,0 +1,4 @@
+Num graphs: 10000
+Sample edges: [(0, 2), (2, 4), (2, 5), (2, 6), (2, 7), (2, 8), (2, 9), (2, 10), (1, 5), (8, 3)]
+Largest graph (#nodes=97, #edges=109)
+Smallest graph (#nodes=11, #edges=10)

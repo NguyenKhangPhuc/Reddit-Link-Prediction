@@ -1,0 +1,13 @@
+Non-Discussion Correlations:
+     attribute         r            p
+      diameter  0.925676 1.220213e-37
+   degcent_avg -0.858803 2.043115e-26
+ closecent_avg -0.884415 7.181058e-30
+clustering_avg -0.246605 2.130196e-02
+
+Discussion Correlations:
+     attribute         r            p
+      diameter  0.747728 6.997342e-16
+   degcent_avg -0.857049 9.431132e-25
+ closecent_avg -0.767976 3.805801e-17
+clustering_avg  0.089699 4.228958e-01

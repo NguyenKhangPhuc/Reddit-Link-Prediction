@@ -1,0 +1,5 @@
+     attribute  pearson_r      p_value
+      diameter   0.924996 1.771263e-37
+   degcent_avg  -0.858255 2.380500e-26
+ closecent_avg  -0.897087 6.771575e-32
+clustering_avg  -0.357567 6.736787e-04

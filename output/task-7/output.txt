@@ -1,0 +1,4 @@
+      Method  Avg Accuracy   Avg AUC
+0  Graph2Vec       0.71675  0.781985
+1       FGSD       0.75375  0.811520
+2     GL2Vec       0.74655  0.806579
